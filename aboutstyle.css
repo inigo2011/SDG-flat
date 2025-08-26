@@ -1,0 +1,94 @@
+nav{
+    background-color: darkgreen;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#page1{
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 300%;
+    color: black;
+    font-weight: bolder;
+    display: flex;
+}
+
+nav img {
+  height: 90px;              
+  margin-right: 15px;
+  margin-left: 15px;        
+}
+
+#page4{
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 300%;
+    color: red;
+    font-weight: bolder;
+    display: flex;
+}
+
+nav .links {
+  display: flex;
+  gap: 15px; 
+  margin-left: auto;
+}
+
+#navtitle{
+    font-size: 300%;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+}
+
+#title{
+    font-size: 650%;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#aboutus{
+    font-size: 150%;
+    margin: 10px;
+    width: 1000px;
+}
+
+#goals{
+    font-size: 500%;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 40px;
+}
+
+#list{
+        font-size: 150%;
+    margin: 10px;
+    width: 1000px;
+}
+.btn {
+  display: inline-block;  
+  margin-top: 0px;  
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  color: white;
+  background-color: #333;      
+  padding: 10px 20px;
+  border-radius: 8px;         
+  text-decoration: none; 
+  font-size: 400%;     
+}
+.btn:hover {
+  background-color: #555;     
+}
+
+#crl{
+    font-size: 500%;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 40px;
+}
+
+#btn1{
+    margin-right: 100px;
+}
